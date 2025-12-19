@@ -1,0 +1,176 @@
+{
+  "heading": "G6_Short Story Writing",
+  "topics": [
+    {
+      "heading": "Short Story Writing",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What is the main purpose of a short story?"],
+    "options": [
+      { "text": "To give detailed facts" },
+      { "text": "To tell a brief, meaningful narrative" },
+      { "text": "To describe only characters" },
+      { "text": "To explain scientific ideas" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which element introduces who the story is about?"],
+    "options": [
+      { "text": "Setting" },
+      { "text": "Theme" },
+      { "text": "Plot" },
+      { "text": "Character" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": ["What does the setting describe?"],
+    "options": [
+      { "text": "Where and when the story happens" },
+      { "text": "What the character learns" },
+      { "text": "The character’s feelings" },
+      { "text": "The solution of the story" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which part of a short story presents the main problem?"],
+    "options": [
+      { "text": "Beginning" },
+      { "text": "Middle" },
+      { "text": "Ending" },
+      { "text": "Title" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["What is the conflict in a story?"],
+    "options": [
+      { "text": "The place where the story happens" },
+      { "text": "The sequence of events" },
+      { "text": "The main problem the character faces" },
+      { "text": "The lesson of the story" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which element shows how the problem is solved?"],
+    "options": [
+      { "text": "Setting" },
+      { "text": "Theme" },
+      { "text": "Resolution" },
+      { "text": "Character" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which element includes the sequence of events?"],
+    "options": [
+      { "text": "Plot" },
+      { "text": "Setting" },
+      { "text": "Character" },
+      { "text": "Theme" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["What does the beginning of a short story usually introduce?"],
+    "options": [
+      { "text": "Resolution" },
+      { "text": "Characters and setting" },
+      { "text": "Theme" },
+      { "text": "Climax" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which element makes the story more engaging by describing actions?"],
+    "options": [
+      { "text": "Theme" },
+      { "text": "Setting" },
+      { "text": "Climax" },
+      { "text": "Events" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["Why is a problem important in a short story?"],
+    "options": [
+      { "text": "It makes the story longer" },
+      { "text": "It creates interest and drives the plot" },
+      { "text": "It confuses the reader" },
+      { "text": "It shows the theme" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["What is an important feature of a good short story?"],
+    "options": [
+      { "text": "Very long descriptions" },
+      { "text": "Clear beginning, middle, and end" },
+      { "text": "Many characters" },
+      { "text": "No conflict" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["What usually appears at the end of a short story?"],
+    "options": [
+      { "text": "A new problem" },
+      { "text": "Setting" },
+      { "text": "Lesson or resolution" },
+      { "text": "Character introduction" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["What does the word “flutter” mean?"],
+    "options": [
+      { "text": "To walk slowly" },
+      { "text": "To move or flap quickly and lightly" },
+      { "text": "To make a loud noise" },
+      { "text": "To stay completely still" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["Which sentence uses “tremble” correctly?"],
+    "options": [
+      { "text": "The leaves tremble because they are too heavy." },
+      { "text": "The lion trembled loudly at the zoo." },
+      { "text": "She began to tremble with nervousness before stepping on stage." },
+      { "text": "He trembled the door open." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["What does the word “halt” mean?"],
+    "options": [
+      { "text": "To jump high" },
+      { "text": "To slow down a little" },
+      { "text": "To stop or come to a complete end" },
+      { "text": "To move backwards" }
+    ],
+    "answer": 2
+  }
+]
+
+    }
+  ]
+}
